@@ -1,0 +1,23 @@
+2025-05-23 23:36:31,428 [INFO] __main__: Starting Trading Bot...
+2025-05-23 23:36:31,432 [ERROR] __main__: Configuration validation failed:
+2025-05-23 23:36:31,433 [ERROR] __main__:   ig_api_key: Value error, ig_api_key must be set to a real value, not a placeholder
+2025-05-23 23:36:31,433 [ERROR] __main__:   ig_username: Value error, ig_username must be set to a real value, not a placeholder
+2025-05-23 23:36:31,433 [ERROR] __main__:   ig_password: Value error, ig_password must be set to a real value, not a placeholder
+2025-05-23 23:36:31,433 [ERROR] __main__:   ig_acc_number: Value error, ig_acc_number must be set to a real value, not a placeholder
+2025-05-23 23:36:31,433 [ERROR] __main__: Failed to load valid configuration. Exiting.
+2025-05-23 23:40:36,468 [INFO] __main__: Starting Trading Bot...
+2025-05-23 23:40:36,475 [ERROR] __main__: Configuration validation failed:
+2025-05-23 23:40:36,476 [ERROR] __main__:   ig_api_key: Value error, ig_api_key must be set to a real value, not a placeholder
+2025-05-23 23:40:36,476 [ERROR] __main__:   ig_username: Value error, ig_username must be set to a real value, not a placeholder
+2025-05-23 23:40:36,476 [ERROR] __main__:   ig_password: Value error, ig_password must be set to a real value, not a placeholder
+2025-05-23 23:40:36,476 [ERROR] __main__:   ig_acc_number: Value error, ig_acc_number must be set to a real value, not a placeholder
+2025-05-23 23:40:36,476 [ERROR] __main__: Failed to load valid configuration. Exiting.
+2025-05-23 23:41:32,027 [INFO] __main__: Starting Trading Bot...
+2025-05-23 23:41:32,029 [INFO] __main__: Configuration loaded. Account type: DEMO, Validation: Enabled
+2025-05-23 23:41:32,056 [INFO] __main__: Database initialized successfully
+2025-05-23 23:41:32,056 [INFO] __main__: Attempting to create IG API session...
+2025-05-23 23:41:32,056 [INFO] trading_ig.rest: Creating new v2 session for user 'ggyour_actual_ig_username_here' at 'https://demo-api.ig.com/gateway/deal'
+2025-05-23 23:41:32,468 [INFO] trading_ig.rest: POST '/session', resp 403
+2025-05-23 23:41:32,468 [ERROR] __main__: IG API Error: HTTP error: 403 {"errorCode":"error.security.api-key-invalid"}
+2025-05-23 23:41:32,469 [ERROR] __main__: Invalid API key. Please check your IG_API_KEY in the .env file
+2025-05-23 23:41:32,469 [ERROR] __main__: Failed to create IG API session. Check your credentials and try again.
